@@ -3,7 +3,7 @@
 * 1.5.0(自動版)
   * 自動寄出簡訊功能
   * 手動寄出簡訊功能  
-  * 下載連結：https://github.com/AndyAWD/FastPass/raw/master/app/release/FastPass.apk  
+  * 下載連結：https://github.com/AndyAWD/FastPass/raw/master/app/release/FastPass160.apk
 
 ***
 
